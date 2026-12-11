@@ -170,6 +170,16 @@ Then run the workflow from the Actions tab.
 </a>
 
 </div>
+🚀 My Project Contributions
+
+Arivu Nest LMS – Admin Module
+
+- Developed 6 Admin Module functionalities.
+- Implemented course creation and module management.
+- Added video, notes and assignment upload features.
+- Contributed to project deployment on Render.
+
+"GitHub Repository" (https://github.com/ramya0512/arivu-nest-lms-prototype/tree/module1-admin/module1_admin) | "Live Demo" (https://arivu-nest-lms-prototype-6.onrender.com/)
 
 ---
 
